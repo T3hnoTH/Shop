@@ -1,0 +1,27 @@
+﻿@model IEnumerable<ProductImage>
+
+@{
+    ViewData["Title"] = "ProductImage List";
+    Layout = "_Layout";
+}
+<link rel="stylesheet" href="~/css/image.css" />
+<a class="btn btn-success" href="@Url.Action("Index", "Product")">Main Products</a>
+@if (!User.Identity.IsAuthenticated)
+{
+    <a class="btn btn-danger" href="@Url.Action("Register", "User")">Ragister</a>
+    <a class="btn btn-primary" href="@Url.Action("Login", "User")">Login</a>
+}
+else
+{
+    <a class="btn btn-success" href="@Url.Action("Insert", "Image")">Insert Image</a>
+}
+
+@foreach (var image in Model)
+{
+<div class="ProductIdImage">
+        <hr />
+        <p class="ProductIdImage"> Product Id: @image.ProductId</p>
+        <img src="~/img/@image.ImageUrl" width="250" alt="Product Image" class="ProductIdImage" />
+</div>
+    
+}

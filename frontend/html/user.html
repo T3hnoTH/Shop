@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/user.css">
+    <title>Shop P41 — Кабінет користувача</title>
+</head>
+<body>
+    <header class="topbar">
+        <a href="../index.html" class="brand">Shop P41</a>
+        <nav class="nav-links">
+            <a href="../index.html" class="nav-link">← На головну</a>
+            <button id="logoutBtn" type="button" class="btn btn-danger" style="display: none;">Вийти</button>
+        </nav>
+    </header>
+
+    <main class="user-container">
+        <section class="card session-card">
+            <h2>Стан сесії</h2>
+            <div id="sessionStatus">Не авторизовано</div>
+        </section>
+
+        <section class="card auth-card">
+            <div class="panel">
+                <button id="login" type="button" class="mode-btn active">Login</button>
+                <button id="register" type="button" class="mode-btn">Register</button>
+            </div>
+
+            <form id="authForm">
+                <div class="form-group" id="usernameGroup" style="display: none;">
+                    <label for="inputUsername">Username</label>
+                    <input id="inputUsername" type="text" placeholder="Your nickname">
+                </div>
+
+                <div class="form-group">
+                    <label for="inputEmail">Email</label>
+                    <input id="inputEmail" type="email" placeholder="email@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="inputPassword">Password</label>
+                    <input id="inputPassword" type="password" placeholder="••••••••" required>
+                </div>
+
+                <button id="submitAuthBtn" type="submit" class="btn btn-primary btn-full">Увійти</button>
+            </form>
+
+            <div id="authMessage" class="message" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <script type="module" src="../js/user.js"></script>
+</body>
+</html>

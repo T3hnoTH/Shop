@@ -1,0 +1,12 @@
+﻿*, html, body {
+    margin: 0;
+    padding: 0;
+}
+
+.ProductIdImage {
+    font-size: 27px;
+    font-family: 'Sans Serif Collection';
+    margin: 10px;
+    background-color: cornflowerblue;
+    color: white;
+}
